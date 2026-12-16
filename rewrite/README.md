@@ -2,14 +2,12 @@
 
 Put Quantumult X rewrite snippets in this folder.
 
-Recommended format:
+Recommended format (remote rewrite files do **not** use `[rewrite_local]` or `[mitm]` section headers):
 
 ```text
-[rewrite_local]
-^https?:\/\/example\.com\/api\/ url script-response-body https://raw.githubusercontent.com/GnaixEuy/quantumultx-config/refs/heads/main/script/example.js
-
-[mitm]
 hostname = example.com
+
+^https?:\/\/example\.com\/api\/ url script-response-body https://raw.githubusercontent.com/GnaixEuy/quantumultx-config/refs/heads/main/script/example.js
 ```
 
 Keep each service in its own snippet so it can be enabled or disabled independently.
