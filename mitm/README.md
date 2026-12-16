@@ -10,3 +10,6 @@ Example:
 hostname = example.com, api.example.com
 ```
 
+## Active Rewrite Hostnames
+
+- `rewrite/siri-llm.snippet` (Siri LLM): `prod-yabuli.qianwen.com`, `oauth2-open.qianwen.com`, `yabuli-sh-prod.oss-cn-shanghai.aliyuncs.com`
